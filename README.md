@@ -13,7 +13,7 @@
 - 🌸 GirlScript Summer of Code (GSSoC) 2024
 
 ## 🏆 Hackathons & Achievements
-- 🏆 Secured Rank 1480 in the **ICPC Asia West Online Preliminary Contest 2026**.
+- 🏆 **ICPC Asia West Regionalist'26** - Top 6 Women's Team and Secured Rank 1480 in the **ICPC Asia West Online Preliminary Contest 2026**.
 - 🌐 Global Rank 210 — **ICPC Algoqueen 2026**
 - 🚀 **Top 15,000** global rank (Top 15%) in **Google Big Code Challenge**
 - 🚀 Selected for **Amazon ML Summer School 2026**
