@@ -25,26 +25,15 @@
 
 ## 🌱 Open Source Contributions
 
-Actively contributing to open-source projects by improving documentation,
-fixing bugs, and enhancing code quality.
+Actively contributing to open-source projects through bug fixes,
+documentation improvements, and code quality enhancements.
 
 ### 🚀 Merged Pull Requests
 
-**1. [UmmAnu](https://github.com/pasekahq/ummanu)**
-- **Problem Statement #1024:** Observer skill lets decision cards be framed as owner questions that never reach the owner's bell.
-- **Solution:** [PR #1026 – Observer Skill Documentation Fix](https://github.com/pasekahq/ummanu/pull/1026)
-- **Status:** ✅ Merged
-
-**2. [dev-utils](https://github.com/abhishekwx7/dev-utils)**
-- **Problem Statement #8:** Username validation accepts whitespace-only usernames.
-- **Solution:** [PR #9 – Fix Whitespace-only Username Validation](https://github.com/abhishekwx7/dev-utils/pull/9)
-- **Status:** ✅ Merged
-
-### 💡 Contribution Highlights
-- Documentation improvements and clarity.
-- Bug identification and validation fixes.
-- Input validation and code quality improvements.
-- Collaboration with open-source maintainers.
+| Project | Problem Statement | Solution | Status |
+|---|---|---|---|
+| [UmmAnu](https://github.com/pasekahq/ummanu) | [#1024 – Observer skill lets decision cards be framed as owner questions that never reach the owner's bell](https://github.com/pasekahq/ummanu/issues/1024) | [PR #1026](https://github.com/pasekahq/ummanu/pull/1026) | ✅ Merged |
+| [dev-utils](https://github.com/abhishekwx7/dev-utils) | [#8 – Username validation accepts whitespace-only usernames](https://github.com/abhishekwx7/dev-utils/issues/8) | [PR #9](https://github.com/abhishekwx7/dev-utils/pull/9) | ✅ Merged |
 
 
 ## 🌐 Socials:
