@@ -25,22 +25,26 @@
 
 ## 🌱 Open Source Contributions
 
-Passionate about contributing to open-source projects, improving code quality,
-fixing bugs, and enhancing developer documentation.
+Actively contributing to open-source projects by improving documentation,
+fixing bugs, and enhancing code quality.
 
-### 🚀 Contributions
+### 🚀 Merged Pull Requests
 
-| Project | Contribution | Status |
-|---|---|---|
-| [UmmAnu](https://github.com/pasekahq/ummanu) | [#1024 – Observer Skill Documentation Fix](https://github.com/pasekahq/ummanu/pull/1024) | ✅ Merged |
-| [UmmAnu](https://github.com/pasekahq/ummanu) | [#1026 – Clarify Observer Decision Card Ownership](https://github.com/pasekahq/ummanu/pull/1026) | 🔄 Open |
-| [dev-utils](https://github.com/abhishekwx7/dev-utils) | [#9 – Fix Whitespace-only Username Validation](https://github.com/abhishekwx7/dev-utils/pull/9) | 🔄 Open |
+**1. [UmmAnu](https://github.com/pasekahq/ummanu)**
+- **Problem Statement #1024:** Observer skill lets decision cards be framed as owner questions that never reach the owner's bell.
+- **Solution:** [PR #1026 – Observer Skill Documentation Fix](https://github.com/pasekahq/ummanu/pull/1026)
+- **Status:** ✅ Merged
 
-### 💡 What I Contribute
-- Bug Fixes & Code Optimization
-- Documentation Improvements
-- Code Quality & Validation
-- Open Source Collaboration
+**2. [dev-utils](https://github.com/abhishekwx7/dev-utils)**
+- **Problem Statement #8:** Username validation accepts whitespace-only usernames.
+- **Solution:** [PR #9 – Fix Whitespace-only Username Validation](https://github.com/abhishekwx7/dev-utils/pull/9)
+- **Status:** ✅ Merged
+
+### 💡 Contribution Highlights
+- Documentation improvements and clarity.
+- Bug identification and validation fixes.
+- Input validation and code quality improvements.
+- Collaboration with open-source maintainers.
 
 
 ## 🌐 Socials:
