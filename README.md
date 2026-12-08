@@ -23,6 +23,24 @@
 - 🥈 Semi-Finalist — **Women Who Master Hackathon by Logitech** (Selected for Zonal Rounds among 99K+ nationwide participants)
 
 
+## 🌱 Open Source Contributions
+
+Passionate about contributing to open-source projects, improving code quality,
+fixing bugs, and enhancing developer documentation.
+
+### 🚀 Contributions
+
+| Project | Contribution | Status |
+|---|---|---|
+| [UmmAnu](https://github.com/pasekahq/ummanu) | [#1024 – Observer Skill Documentation Fix](https://github.com/pasekahq/ummanu/pull/1024) | ✅ Merged |
+| [UmmAnu](https://github.com/pasekahq/ummanu) | [#1026 – Clarify Observer Decision Card Ownership](https://github.com/pasekahq/ummanu/pull/1026) | 🔄 Open |
+| [dev-utils](https://github.com/abhishekwx7/dev-utils) | [#9 – Fix Whitespace-only Username Validation](https://github.com/abhishekwx7/dev-utils/pull/9) | 🔄 Open |
+
+### 💡 What I Contribute
+- Bug Fixes & Code Optimization
+- Documentation Improvements
+- Code Quality & Validation
+- Open Source Collaboration
 
 
 ## 🌐 Socials:
