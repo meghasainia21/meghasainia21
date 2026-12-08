@@ -35,13 +35,14 @@
 
 # 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=meghasainia21&theme=radical&hide_border=false&include_all_commits=false&count_private=false)
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=meghasainia21&theme=radical&hide_border=true&include_all_commits=true" height="180" />
+  <img src="https://streak-stats.demolab.com/?user=meghasainia21&theme=radical&hide_border=true" height="180" />
+</p>
 
-![](https://nirzak-streak-stats.vercel.app/?user=meghasainia21&theme=radical&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=meghasainia21&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-</div>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=meghasainia21&theme=radical&hide_border=true&layout=compact&langs_count=8" height="180" />
+</p>
 
 ## 🏆 Featured Projects
 
