@@ -6,11 +6,9 @@
 </div>
 
 # 💫 About Me:
-💻 AI Engineer & Full Stack Developer specializing in modern web technologies.<br> 🏆 LeetCode – Top 13% | CodeChef – 3★ Rated. <br>🧠 Skilled in DSA and Machine Learning Technologies.<br>🏆 Participated in 50+ Coding Competitions & Hackathons, with multiple finalist positions and competitive programming achievements.<br>🌱 I am deeply enthusiastic about Open Source and have actively participated in:<br>
+💻 AI Engineer & Full Stack Developer specializing in modern web technologies.<br> 🏆 LeetCode – Top 13% | CodeChef – 3★ Rated. <br>🧠 Skilled in DSA and Machine Learning Technologies.<br>🏆 Participated in 50+ Coding Competitions & Hackathons, with multiple finalist positions and competitive programming achievements.<br>
 
-- 🌸 Google Summer of Code (GSoC) 2024
-- ❄️ Social Winter of Code (SWoC) 2025
-- 🌸 GirlScript Summer of Code (GSSoC) 2024
+
 
 ## 🏆 Hackathons & Achievements
 - 🏆 **ICPC Asia West Regionalist'26** - Top 6 Women's Team and secured Rank 1480 in the **ICPC Asia West Online Preliminary Contest 2026**.
@@ -24,6 +22,12 @@
 
 
 ## 🌱 Open Source Contributions
+
+🌱 I am deeply enthusiastic about Open Source and have actively participated in:<br>
+
+- 🌸 Google Summer of Code (GSoC) 2024
+- ❄️ Social Winter of Code (SWoC) 2025
+- 🌸 GirlScript Summer of Code (GSSoC) 2024
 
 Actively contributing to open-source projects through bug fixes,
 documentation improvements, and code quality enhancements.
