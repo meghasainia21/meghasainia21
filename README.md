@@ -12,7 +12,7 @@
 
 ## 🏆 Hackathons & Achievements
 - 🏆 **ICPC Asia West Regionalist'26** - Top 6 Women's Team and secured Rank 1480 in the **ICPC Asia West Online Preliminary Contest 2026**.
-- 🌐 Global Rank 210 — **ICPC Algoqueen 2026**
+- 🌐 Global Rank 423 — **ICPC Algoqueen 2026**
 - 🚀 **Top 15,000** global rank (Top 15%) in **Google Big Code Challenge**
 - 🚀 Selected for **Amazon ML Summer School 2026**
 - 🥈 Finalist — **Hack4Delhi Hackathon(Top 50🏆)**  
