@@ -6,7 +6,7 @@
 </div>
 
 # 💫 About Me:
-💻 AI Engineer & Full Stack Developer specializing in modern web technologies.<br> 🏆 LeetCode – Top 13% | CodeChef – 3★ Rated. <br>🧠 Skilled in DSA and Machine Learning Technologies.<br>🏆 Participated in 50+ Coding Competitions & Hackathons, with multiple finalist positions and competitive programming achievements.<br>
+💻 AI Engineer & Full Stack Developer specializing in modern web technologies.<br> 🏆 LeetCode – Top 10% | CodeChef – 3★ Rated. <br>🧠 Skilled in DSA and Machine Learning Technologies.<br>🏆 Participated in 50+ Coding Competitions & Hackathons, with multiple finalist positions and competitive programming achievements.<br>
 
 
 
